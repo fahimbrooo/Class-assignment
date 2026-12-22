@@ -1,5 +1,5 @@
-/* Question: Write a C program to find the sum, subtraction, 
-   multiplication, and division of two numbers. */
+/* Question: Write a program to find the addition, subtraction, 
+   multiplication, quotient and reminder of two integers. */
 
 #include <stdio.h>
 
